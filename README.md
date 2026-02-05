@@ -2,8 +2,7 @@
 
 ## 🎯 Descripción del proyecto
 
-Proyecto de análisis de datos end-to-end enfocado en segmentación de clientes, desarrollado como proyecto final del **módulo de Visualización de Datos** 
-del Bootcamp Data Driven Decision Specialist
+Proyecto de análisis de datos end-to-end enfocado en segmentación de clientes, desarrollado como proyecto final del **módulo de Data Visualization**  del Bootcamp Data Driven Decision Specialist
 
 Este proyecto demuestra un flujo completo de análisis de datos: desde el análisis exploratorio (EDA) y limpieza de datos en Python, 
 hasta la creación de dashboards interactivos en Power BI para comunicación con stakeholders de negocio.
@@ -87,10 +86,10 @@ hasta la creación de dashboards interactivos en Power BI para comunicación con
 ## 📊 Previsualización
 
 
-**Vista del dashboard:**
+**Vista del dashboard:**       
 ![Dashboard](imagenes/dashboard.png)
 
-**Reporte de insights:**
+**Reporte de insights:**       
 ![Insights](imagenes/informe.png)
 
 ---
@@ -110,7 +109,7 @@ hasta la creación de dashboards interactivos en Power BI para comunicación con
 
 **Bootcamp:** Data Driven Decision Specialist  
 **Módulo:** Data Visualization  
-**Tipo de Proyecto:** Proyecto final de módulo
+**Tipo de Proyecto:** Proyecto final de módulo     
 **Fecha de finalización:** Enero 2026
 
 ---
